@@ -11,7 +11,7 @@
  *              If any are missing, please check README.css. Items not included here are listed here.
  * @author      toshi (https://github.com/k08045kk)
  * @license     MIT License | https://github.com/k08045kk/userChrome.menus.css/blob/master/LICENSE
- * @version     157.20261018
+ * @version     161.20261130
  * @since       57.20171227 - First edition
  * @see         https://github.com/k08045kk/userChrome.menus.css
  * @see         https://www.bugbugnow.net/2017/12/firefox-quantum-57.html
@@ -65,9 +65,10 @@
         #context_bookmarkSelectedTabs,                  /* [Bookmark Tabs…] */
         #context_bookmarkTab,                           /* [Bookmark Tab] 64+ */
         #context_moveTabOptions,                        /* [Move Tab] 64+ 67+ */
+/*        #context_openTabInWindow,                     /*   [Move to New Window] 67+ 161+ */
+/*        #context_openTabInMiniWindow,                 /*   [Move to Mini Window] 161+ */
 /*        #context_moveToStart,                         /*   [Move to Start] 67+ */
 /*        #context_moveToEnd,                           /*   [Move to End] 67+ */
-/*        #context_openTabInWindow,                     /*   [Move to New Window] 67+ */
         #tabContextMenu > .share-tab-url-item,          /* [Share] 89+ 92+ */
         #context_reopenInContainer,                     /* [Open in New Container Tab] 88+ 89+ */
 /*                                                      /*   Container */
@@ -251,6 +252,7 @@
 /*      #context-pdfjs-selectall,                       /* [Select All] 110+? */
 /*      #context-sep-pdfjs-selectall,                   /* [----------------] 110+? */
 /*      #context-take-screenshot,                       /* [Take Screenshot] 88+ 110+ (screenshots.browser.component.enabled=true) */
+        #context-use-mini-window,                       /* [Move Section to Mini Window] 161+ */
 /*      #context-sep-screenshots,                       /* [----------------] 88+ 110+ */
         #context-keywordfield,                          /* [Add a Keyword for this Search…] 88+ */
         #context-add-engine,                            /* [Add Search Engine] 141+? */

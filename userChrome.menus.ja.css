@@ -11,7 +11,7 @@
  *              不足がある場合、 README.css を確認してください。ここに含まれない項目を記載しています。
  * @author      toshi (https://github.com/k08045kk)
  * @license     MIT License | https://github.com/k08045kk/userChrome.menus.css/blob/master/LICENSE
- * @version     157.20261018
+ * @version     161.20261130
  * @since       57.20171227 - 初版
  * @see         https://github.com/k08045kk/userChrome.menus.css
  * @see         https://www.bugbugnow.net/2017/12/firefox-quantum-57.html
@@ -65,9 +65,11 @@
         #context_bookmarkSelectedTabs,                  /* [タブをブックマーク...] */
         #context_bookmarkTab,                           /* [タブをブックマーク] 64+ */
         #context_moveTabOptions,                        /* [タブを移動] 64+ 67+ */
-/*        #context_moveToStart,                         /*   [最初のタブへ移動] 67+ */
-/*        #context_moveToEnd,                           /*   [最後のタブへ移動] 67+ */
-/*        #context_openTabInWindow,                     /*   [新しいウィンドウへ移動] 67+ */
+/*        #context_openTabInWindow,                     /*   [新しいウィンドウへ移動] 67+ 161+ */
+/*        #context_openTabInWindow,                     /*   [ミニウィンドウへ移動] 161+ */
+/*        #context_moveToStart,                         /*   [先頭へ移動] 67+ 161+ */
+/*        #context_moveToEnd,                           /*   [末尾へ移動] 67+ 161+ */
+        #tabContextMenu > .share-tab-url-item,          /* [共有] 89+ 92+ */
         #tabContextMenu > .share-tab-url-item,          /* [共有] 89+ 92+ */
         #context_reopenInContainer,                     /* [新しいコンテナータブで開く] 88+ 89+ */
 /*                                                      /*   コンテナー */
@@ -251,6 +253,7 @@
 /*      #context-pdfjs-selectall,                       /* [すべて選択] 110+? */
 /*      #context-sep-pdfjs-selectall,                   /* [----------------] 110+? */
 /*      #context-take-screenshot,                       /* [スクリーンショットを撮影] 88+ 110+? (screenshots.browser.component.enabled=true) */
+        #context-use-mini-window,                       /* [選択範囲をミニウィンドウへ移動] 161+ */
 /*      #context-sep-screenshots,                       /* [----------------] 88+ 110+? */
         #context-keywordfield,                          /* [この検索にキーワードを設定...] 88+ */
         #context-add-engine,                            /* [検索エンジンを追加] 141+? */
